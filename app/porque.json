@@ -1,0 +1,20 @@
+{
+ "revision": 1,
+ "rotulo": {
+  "es": "El porqué de Backgammon",
+  "en": "Why Backgammon"
+ },
+ "titulo": {
+  "es": "Los dados no lo deciden todo",
+  "en": "The dice don't decide everything"
+ },
+ "texto": {
+  "es": "Por qué hice Backgammon y por qué vale la pena aprender a jugarlo bien.",
+  "en": "Why I made Backgammon, and why it's worth learning to play it well."
+ },
+ "cuerpo": {
+  "es": "El backgammon es de los juegos de mesa más antiguos que se siguen jugando. Viene de los juegos de tablas que se juegan desde hace siglos alrededor del Mediterráneo: en Grecia es tavli, en Turquía tavla, y en muchas casas es el juego de la sobremesa. Se aprende en cinco minutos, pero detrás de cada tirada hay decisiones que separan a quien juega de quien solo mueve fichas.\n\nLos dados ponen la suerte; tú pones lo demás. Casi siempre hay una jugada mejor que las otras, y en backgammon el cubo convierte cada partida en una negociación. Por eso hice una app para aprender: las 15 tiradas de apertura con sus respuestas, tácticas para entrenar el ojo y un repaso de tus matches de backgammon contra la app que te dice qué jugaste bien y qué pudiste jugar mejor.\n\nLos rivales de la app tienen cada uno su nivel y su estilo, y en línea los dados los sortea un servidor que ninguno de los dos puede tocar, para que nadie dude de que son justos.\n\nJugar, las 15 aperturas con tres respuestas de cada una, las tácticas fáciles y Contar pips son gratis y sin anuncios. Quien se hace Pro sostiene la app y abre las demás respuestas y tácticas, y extras como tableros de colección.\n\nUn juego de mesa es para jugarlo con alguien. Te recomiendo jugar con tus amigos y tu familia, en un tablero de verdad o en línea si están lejos. Backgammon es un lugar para aprender y para jugar mejor.",
+  "en": "Backgammon is one of the oldest board games still played today. It comes from the tables games that have been played around the Mediterranean for centuries: in Greece it's tavli, in Turkey tavla, and in many homes it's the game after dinner. You can learn it in five minutes, but behind every roll there are decisions that separate those who play from those who just move checkers.\n\nThe dice bring the luck; you bring the rest. There's almost always a play that's better than the others, and in backgammon the cube turns every game into a negotiation. That's why I made an app for learning: the 15 opening rolls with their replies, tactics to train your eye, and a review of your backgammon matches against the app that tells you what you played well and what you could have played better.\n\nEach of the app's opponents has its own level and style, and online the dice are rolled by a server neither player can touch, so nobody has to wonder whether they're fair.\n\nPlaying, the 15 openings with three replies each, the easy tactics and Pip count are free, with no ads. Those who go Pro support the app and unlock the other replies and tactics, plus extras like collector's boards.\n\nA board game is meant to be played with someone. I recommend playing with your friends and family, on a real board or online if they're far away. Backgammon is a place to learn and to play better."
+ },
+ "firma": "Carlos Carmona"
+}
